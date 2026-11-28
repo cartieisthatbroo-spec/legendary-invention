@@ -1,2 +1,2 @@
 - name: Unzip project
-  run: unzip -q your-project-name.zip
+  run: unzip -q GameMakerAndroid-APK-ready.zip
